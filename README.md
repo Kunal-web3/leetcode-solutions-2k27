@@ -28,4 +28,12 @@
 |  |
 | ------- |
 | [1796-second-largest-digit-in-a-string](https://github.com/Kunal-web3/leetcode-solutions-2k27/tree/master/1796-second-largest-digit-in-a-string) |
+## Binary Search
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Kunal-web3/leetcode-solutions-2k27/tree/master/0278-first-bad-version) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Kunal-web3/leetcode-solutions-2k27/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
