@@ -11,6 +11,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Kunal-web3/leetcode-solutions-2k27/tree/master/0001-two-sum) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Kunal-web3/leetcode-solutions-2k27/tree/master/1796-second-largest-digit-in-a-string) |
 ## Linked List
 |  |
 | ------- |
@@ -23,4 +24,8 @@
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Kunal-web3/leetcode-solutions-2k27/tree/master/0002-add-two-numbers) |
+## String
+|  |
+| ------- |
+| [1796-second-largest-digit-in-a-string](https://github.com/Kunal-web3/leetcode-solutions-2k27/tree/master/1796-second-largest-digit-in-a-string) |
 <!---LeetCode Topics End-->
